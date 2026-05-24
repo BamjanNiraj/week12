@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Profile | Name Card</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="nav-menu">
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About Me</a>
+            <a href="#">Skills</a>
+            <a href="#">Contact</a>
+        </div>
+        <main class="container">
+        
+        <button id="dark-mode-toggle">Switch to Dark Mode</button>
+    </main>
+    </nav>
+
+    <header class="page-header">
+        <h1>Niraj Bamjan</h1>
+        <p>Aspiring Web Developer | Creative Thinker</p>
+    </header>
+
+    <main class="content-wrapper">
+        
+        <section class="card about-card">
+            <h2>About Me</h2>
+            
+            <img src="https://i.ibb.co/v4bcxR4z/IMG-1204.avif" alt="Niraj Bamjan Profile Picture" class="profile-img">
+            
+            <p>
+                Hello! My name is Niraj Bamjan. I am currently learning web development.
+                This personal profile page is built using HTML, CSS variables, and Flexbox.
+                I enjoy creating clean, interactive, and responsive websites.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>My Skills</h2>
+            <ul class="skills-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Flexbox Layout</li>
+                <li>Responsive Design</li>
+            </ul>
+
+            <h3>Goals</h3>
+            <p>
+                My goal is to become a professional front-end developer and
+                build modern, user-friendly web applications.
+            </p>
+        </section>
+
+    </main>
+    <!-- ================= Hobby Gallery Section ================= -->
+<section id="hobby-gallery" style="text-align: center; padding: 40px 20px; background-color: #f9f9f9; border-radius: 10px; margin: 20px auto; max-width: 600px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+    <h2 style="margin-bottom: 20px; color: #333;">My Hobby Gallery</h2>
+    
+    
+    <div class="gallery-container" style="margin-bottom: 20px;">
+        <img id="gallery-img" src="https://i.ibb.co/v4bcxR4z/IMG-1204.avif" alt="My Hobby" style="width: 100%; max-width: 500px; height: 350px; object-fit: cover; border-radius: 8px; border: 3px solid #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+    </div>
+    
+    <button id="next-btn" style="background-color: #0e0f10; color: white; border: none; padding: 12px 24px; font-size: 16px; border-radius: 5px; cursor: pointer; transition: background 0.3s ease;">
+        Next Photo ➜
+    </button>
+</section>
+
+    <footer class="footer">
+        <p>© 2026 Niraj Bamjan||Project</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
